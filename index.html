@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeghaGuide — Request Account Deletion</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #1976D2;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 20px;
+      color: #333;
+      margin-bottom: 16px;
+    }
+    .warning {
+      background: #fee2e2;
+      border-left: 4px solid #dc2626;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .warning p {
+      color: #7f1d1d;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 6px;
+      margin-top: 16px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 16px;
+      font-family: inherit;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #1976D2;
+    }
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+    .helper {
+      font-size: 12px;
+      color: #666;
+      margin-top: 4px;
+    }
+    .checkbox-group {
+      margin-top: 16px;
+    }
+    .checkbox-group label {
+      display: flex;
+      align-items: flex-start;
+      font-weight: normal;
+      cursor: pointer;
+    }
+    .checkbox-group input[type="checkbox"] {
+      width: auto;
+      margin-right: 8px;
+      margin-top: 2px;
+    }
+    button {
+      width: 100%;
+      padding: 16px;
+      background: #dc2626;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 24px;
+    }
+    button:hover {
+      background: #b91c1c;
+    }
+    button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+    }
+    .footer a {
+      color: #1976D2;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">😔 MeghaGuide</div>
+    <p class="subtitle">Account Deletion Request</p>
+
+    <div class="warning">
+      <p><strong>Warning:</strong> Deleting your account will permanently remove all your data including guides, places, reviews, and uploaded images. This action cannot be undone.</p>
+    </div>
+
+    <!-- Google Form for account deletion requests -->
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLSc2xBXE2UlcZQUIAZw4wBpAb2YyzM6QkQPexMTJzAApDN7qdg/formResponse" method="POST" target="_blank">
+
+      <label for="email">Email Address *</label>
+      <input 
+        type="email" 
+        id="email" 
+        name="entry.123456789" 
+        placeholder="your-email@gmail.com"
+        required
+      >
+      <p class="helper">The email associated with your MeghaGuide account</p>
+
+      <label for="reason">Reason for Deletion (Optional)</label>
+      <textarea 
+        id="reason" 
+        name="entry.987654321" 
+        placeholder="Tell us why you're leaving..."
+      ></textarea>
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" required>
+          <span>I understand that deleting my account is permanent and cannot be reversed. All my data will be permanently deleted.</span>
+        </label>
+      </div>
+
+      <button type="submit">Request Account Deletion</button>
+    </form>
+
+    <div class="footer">
+      <p>Need help? Contact us at <a href="mailto:meghaguide2026@gmail.com">meghaguide2026@gmail.com</a></p>
+      <p style="margin-top: 8px;"><a href="https://your-privacy-policy-url.com">Privacy Policy</a></p>
+    </div>
+  </div>
+</body>
+</html>
